@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">肯德基 Skill</title>
+  <desc id="desc">肯德基 Skill 仓库置顶图。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f4"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f3f8ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#5a140e" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .brand{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;font-size:92px;font-weight:780;fill:#211b1a}
+      .markText{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;font-size:52px;font-weight:820;fill:#fff}
+      .ring{fill:none;stroke:#de2e2b;stroke-width:22;stroke-linecap:round}
+      .soft{fill:#fff;stroke:#efd9d2;stroke-width:2;filter:url(#shadow)}
+      .red{fill:#de2e2b}
+      .blue{fill:#1677ff}
+      .green{fill:#16845b}
+    </style>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1055" cy="94" r="180" fill="#ffe8e5"/>
+  <circle cx="150" cy="550" r="210" fill="#eaf4ff"/>
+  <circle cx="1125" cy="540" r="95" fill="#eef7ef"/>
+  <rect class="soft" x="86" y="76" width="1108" height="488" rx="36"/>
+  <g transform="translate(208 174)">
+    <circle class="red" cx="146" cy="146" r="118"/>
+    <path class="ring" d="M87 112c25-44 92-44 118 0"/>
+    <rect x="82" y="171" width="128" height="28" rx="14" fill="#fff"/>
+    <text class="markText" x="85" y="158">K</text>
+    <text class="markText" x="140" y="158">F</text>
+    <text class="markText" x="195" y="158">C</text>
+    <circle class="blue" cx="276" cy="58" r="18"/>
+    <circle class="green" cx="42" cy="255" r="14"/>
+  </g>
+  <text class="brand" x="548" y="290">肯德基 Skill</text>
+  <rect x="552" y="330" width="410" height="12" rx="6" fill="#de2e2b"/>
+</svg>

@@ -1,5 +1,17 @@
 # custom
 *.prod.toml
+FEASIBILITY_REPORT.md
+state/*
+!state/
+!state/creator.md
+tools/state/
+runs/*
+!runs/
+!runs/creator.md
+!runs/*.sample.json
+tmp/*
+!tmp/
+!tmp/creator.md
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

@@ -1,0 +1,19 @@
+{
+  "profile": "daily-latte-public-example",
+  "storeKeyword": "人民广场",
+  "gbCityCode": "310100",
+  "productQuery": "拿铁",
+  "temperature": "hot",
+  "size": "medium",
+  "sugar": "无糖",
+  "date": "",
+  "time": "10:30",
+  "timezone": "Asia/Shanghai",
+  "authFile": "state/kfc_auth_state.json",
+  "maxStage": "cart_update",
+  "paymentMethod": "alipay",
+  "balance": {
+    "mode": "unknown",
+    "availableFen": null
+  }
+}
